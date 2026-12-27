@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="el" data-lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Κόρη · Πρόταση για την Αθήνα · George Petrides</title>
+<meta name="claude:search" content="A bilingual Greek and English proposal page for Kore, a monumental figurative sculpture by George Petrides proposed for Athens. It shows renders of the figure, a young woman with a backpack holding a flower bud, with scale, making, the sculptor's existing Athens works and a studio contact. Dark green and cream editorial layout with serif type. Also: sculpture proposal microsite, public art pitch.">
+<meta name="description" content="Kore: a proposal by sculptor George Petrides for a monumental sculpture in Athens. The Archaic Kore as she would stand today, a student with a backpack.">
+<meta property="og:title" content="Kore · A proposal for Athens · George Petrides">
+<meta property="og:description" content="A monumental sculpture: the Archaic Kore as she would stand today.">
+<meta property="og:image" content="hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=GFS+Didot&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1A4A3D;--deep:#0C302A;--cream:#E6E3D5;--gold:#C69A5C;--goldink:#7A5A2E;--ink:#1A1E1B;--body:#33382F;--folio:#6B7168;--sage:#6E8F80}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--body);font-family:"GFS Didot","EB Garamond",Georgia,serif;font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+[data-lang=en] body,[data-lang=en] h1,[data-lang=en] h2{font-family:"EB Garamond","GFS Didot",Georgia,serif}
+[data-lang=en] body{font-size:19px}
+html[data-lang=el] .en,html[data-lang=en] .el{display:none!important}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--goldink);margin:0 0 14px}
+.dark .eyebrow{color:var(--gold)}
+h1,h2{font-weight:400;color:var(--ink);margin:0;line-height:1.12}
+h2{font-size:clamp(28px,4.4vw,40px);margin-bottom:22px}
+.dark{background:var(--deep);color:#D9D6C6}
+.dark h1,.dark h2{color:var(--cream)}
+p{margin:0 0 1em;max-width:62ch}
+em{font-family:"EB Garamond",serif;font-style:italic}
+.rule{height:1px;background:var(--sage);opacity:.55;margin:0}
+
+/* top bar */
+.bar{position:absolute;top:0;left:0;right:0;z-index:5}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:18px;padding-bottom:18px}
+.bar a.name{font-size:13px;letter-spacing:.22em;text-transform:uppercase;text-decoration:none;color:var(--cream)}
+.langs button{background:none;border:0;color:#9FB5AB;font:inherit;font-size:14px;padding:10px 8px;min-height:44px;cursor:pointer}
+.langs button[aria-pressed=true]{color:var(--cream);text-decoration:underline;text-underline-offset:5px}
+.langs button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;border:6px solid #8E2B22}
+.hero>.wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:end;min-height:min(92vh,860px);padding-top:90px}
+.hero .txt{padding-bottom:70px}
+.hero h1{font-size:clamp(64px,13vw,150px);letter-spacing:.06em;margin-bottom:22px}
+.hero .sub{font-size:clamp(19px,2.3vw,24px);line-height:1.45;color:#D9D6C6;max-width:24ch}
+.hero .by{margin-top:26px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.hero figure{margin:0;align-self:end;justify-self:center}
+.hero figure img{height:min(78vh,760px);width:auto;filter:drop-shadow(0 30px 40px rgba(0,0,0,.45))}
+
+section{padding:84px 0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.note{border-left:1px solid var(--sage);padding-left:20px;font-size:16px;color:var(--folio)}
+.note b{font-weight:400;color:var(--goldink);letter-spacing:.2em;font-size:11px;text-transform:uppercase;display:block;margin-bottom:6px}
+
+/* views */
+.views{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:end;margin-top:34px}
+.views figure{margin:0;background:var(--green);height:440px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}
+.views figure.fig img{height:94%;width:auto}
+.views figure.sq img{width:100%;height:100%;object-fit:cover}
+.cap{font-size:13px;color:#9FB5AB;margin-top:16px}
+
+/* facts */
+dl{margin:0;display:grid;grid-template-columns:150px 1fr;column-gap:22px}
+dt{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--goldink);padding:15px 0;border-top:1px solid rgba(110,143,128,.55)}
+dd{margin:0;padding:11px 0 13px;border-top:1px solid rgba(110,143,128,.55);font-size:17px}
+
+/* scale */
+.scale{position:relative;height:440px;border-bottom:1px solid var(--ink);display:flex;align-items:flex-end;justify-content:center;gap:46px}
+.scale .st{display:flex;flex-direction:column;align-items:center}
+.scale .st img{height:294px;width:auto;margin-bottom:-3px}
+.scale .plinth{width:92px;height:126px;background:#CFCBB8;border:1px solid #A9A592}
+.scale svg{height:245px;width:auto;fill:var(--sage)}
+.scale .tick{position:absolute;left:0;font-size:12px;color:var(--folio);border-top:1px dashed #A9A592;width:100%;padding-top:2px}
+.scalecap{font-size:13px;color:var(--folio);margin-top:10px}
+
+/* works */
+.works{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.works ul{list-style:none;margin:0;padding:0}
+.works li{padding:18px 0;border-top:1px solid rgba(110,143,128,.45)}
+.works li:last-child{border-bottom:1px solid rgba(110,143,128,.45)}
+.works li strong{display:block;font-weight:400;color:var(--cream);font-size:21px;line-height:1.25}
+.works li>span{font-size:15px;color:#9FB5AB}
+.works figure{margin:0}
+.works figcaption{font-size:13px;color:#9FB5AB;margin-top:10px}
+
+.contact{text-align:center}
+.contact p{margin-left:auto;margin-right:auto}
+.btn{display:inline-block;margin-top:14px;padding:15px 30px;border:1px solid var(--goldink);color:var(--ink);text-decoration:none;font-size:14px;letter-spacing:.14em}
+.btn:hover{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+footer{padding:34px 0 46px;font-size:13px;color:#9FB5AB}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 22px}
+footer a{padding:8px 0;display:inline-block}
+
+@media (max-width:820px){
+ body{font-size:17px}
+ section{padding:60px 0}
+ .hero>.wrap{grid-template-columns:1fr;min-height:0;padding-top:84px;gap:0}
+ .hero .txt{padding-bottom:26px}
+ .hero figure img{height:62vh}
+ .two,.works{grid-template-columns:1fr;gap:34px}
+ .views{grid-template-columns:1fr 1fr}
+ .views figure{height:300px}
+ dl{grid-template-columns:1fr}
+ dt{padding:14px 0 0}
+ dd{border-top:0;padding:2px 0 14px}
+ .scale{height:400px;gap:28px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="dark hero">
+ <div class="bar"><div class="wrap">
+  <a class="name" href="https://www.petrides.art">George Petrides</a>
+  <div class="langs" role="group" aria-label="Language">
+   <button type="button" data-set="el" aria-pressed="true">Ελληνικά</button>
+   <button type="button" data-set="en" aria-pressed="false">English</button>
+  </div>
+ </div></div>
+ <div class="wrap">
+  <div class="txt">
+   <p class="eyebrow"><span class="el">ΠΡΟΤΑΣΗ ΓΙΑ ΤΗΝ ΑΘΗΝΑ</span><span class="en">Proposal for Athens</span></p>
+   <h1><span class="el">ΚΟΡΗ</span><span class="en">KORE</span></h1>
+   <p class="sub"><span class="el">Ένα μνημειακό γλυπτό: η αρχαϊκή Κόρη, όπως θα στεκόταν σήμερα.</span><span class="en">A monumental sculpture: the Archaic Kore, as she would stand today.</span></p>
+   <p class="by"><span class="el">ΓΙΩΡΓΟΣ ΠΕΤΡΙΔΗΣ · ΓΛΥΠΤΗΣ</span><span class="en">George Petrides · Sculptor</span></p>
+  </div>
+  <figure><img src="hero.webp" width="562" height="1300" alt="Kore: a young woman with a backpack, raising a flower bud to her chest"></figure>
+ </div>
+</header>
+
+<main>
+<section>
+ <div class="wrap two">
+  <div>
+   <p class="eyebrow"><span class="el">Η ΙΔΕΑ</span><span class="en">The idea</span></p>
+   <h2><span class="el">Χωρίς χιτώνα, με σακίδιο</span><span class="en">No chiton. A backpack.</span></h2>
+   <div class="el">
+    <p>Η Κόρη είναι μια σύγχρονη ερμηνεία των αρχαϊκών Κορών, των αγαλμάτων που εκτίθενται στο Μουσείο της Ακρόπολης και στο Εθνικό Αρχαιολογικό Μουσείο.</p>
+    <p>Δεν φορά χιτώνα. Είναι ντυμένη όπως μια εικοσιδυάχρονη φοιτήτρια, με σακίδιο στην πλάτη, το σώμα σε κίνηση και το κεφάλι στραμμένο στο πλάι. Με το χέρι της φέρνει στο στήθος ένα μπουμπούκι.</p>
+   </div>
+   <div class="en">
+    <p>Kore is a contemporary reading of the Archaic korai, the statues shown in the Acropolis Museum and the National Archaeological Museum.</p>
+    <p>She wears no chiton. She is dressed as a twenty-two-year-old university student, a backpack on her back, her body in motion and her head turned to one side. Her hand raises a flower bud to her chest.</p>
+   </div>
+  </div>
+  <div class="note">
+   <b><span class="el">Η ΑΝΑΦΟΡΑ</span><span class="en">The reference</span></b>
+   <p class="el">Το μπουμπούκι έρχεται από τη Φρασίκλεια, έργο του Αριστίωνα του Παρίου (περ. 550–540 π.Χ.). Το άγαλμα βρέθηκε το 1972 στη Μερέντα της Αττικής, κρατά έναν κάλυκα λωτού και εκτίθεται στο Εθνικό Αρχαιολογικό Μουσείο.</p>
+   <p class="en">The bud comes from the Phrasikleia Kore by Aristion of Paros (c. 550–540 BC). Excavated in 1972 at Merenda in Attica, the statue holds a lotus bud and stands in the National Archaeological Museum.</p>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap">
+  <p class="eyebrow"><span class="el">ΟΨΕΙΣ ΤΟΥ ΓΛΥΠΤΟΥ</span><span class="en">Views of the sculpture</span></p>
+  <h2><span class="el">Από κάθε πλευρά</span><span class="en">From every side</span></h2>
+  <div class="views">
+   <figure class="fig"><img src="side.webp" width="313" height="1000" loading="lazy" alt="Kore, side view"></figure>
+   <figure class="sq"><img src="bud.webp" width="800" height="800" loading="lazy" alt="Detail: the hand holding the flower bud"></figure>
+   <figure class="fig"><img src="back.webp" width="334" height="1000" loading="lazy" alt="Kore, rear view with the backpack"></figure>
+   <figure class="sq"><img src="pack.webp" width="800" height="800" loading="lazy" alt="Detail: the backpack"></figure>
+  </div>
+  <p class="cap"><span class="el">Εικόνες από το ψηφιακό πρόπλασμα του γλύπτη.</span><span class="en">Images from the sculptor's digital model.</span></p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap two">
+  <div>
+   <p class="eyebrow"><span class="el">ΤΟ ΕΡΓΟ</span><span class="en">The work</span></p>
+   <h2><span class="el">Κλίμακα και κατασκευή</span><span class="en">Scale and making</span></h2>
+   <dl>
+    <dt><span class="el">ΥΨΟΣ</span><span class="en">Height</span></dt>
+    <dd><span class="el">Περίπου 3 μέτρα μαζί με τη βάση, ή μεγαλύτερο, ανάλογα με τη θέση.</span><span class="en">About 3 metres including the base, or larger, depending on the site.</span></dd>
+    <dt><span class="el">ΥΛΙΚΟ</span><span class="en">Material</span></dt>
+    <dd><span class="el">Ανακυκλωμένα υλικά, όπως στην <em>Αρεταίεια</em>.</span><span class="en">Recycled materials, as in <em>Aretaieia</em>.</span></dd>
+    <dt><span class="el">ΚΑΤΑΣΚΕΥΗ</span><span class="en">Fabrication</span></dt>
+    <dd><span class="el">Περίπου 3 μήνες στο εργαστήριο του γλύπτη, από τη συμφωνία για το τελικό σχέδιο.</span><span class="en">About 3 months in the sculptor's studio, counted from agreement on the final design.</span></dd>
+    <dt><span class="el">ΒΑΣΗ ΚΑΙ ΘΕΣΗ</span><span class="en">Base and site</span></dt>
+    <dd><span class="el">Σχεδιάζονται μαζί με τον φορέα που θα φιλοξενήσει το έργο.</span><span class="en">Designed together with the host institution.</span></dd>
+    <dt><span class="el">ΕΓΚΡΙΣΕΙΣ</span><span class="en">Approvals</span></dt>
+    <dd><span class="el">Κατά περίπτωση, από τον Δήμο ή το Υπουργείο Πολιτισμού. Στα δύο υπαίθρια έργα του γλύπτη στην Αθήνα χρειάστηκαν από 4 μήνες έως πάνω από 2 χρόνια.</span><span class="en">By the Municipality or the Ministry of Culture, as the site requires. For the sculptor's two outdoor works in Athens they took from 4 months to more than 2 years.</span></dd>
+   </dl>
+  </div>
+  <div>
+   <div class="scale" role="img" aria-label="Scale: the sculpture on its base, about 3 metres, beside a person of 1.75 metres">
+    <div class="tick" style="bottom:420px">3 m</div>
+    <div class="tick" style="bottom:280px">2 m</div>
+    <div class="tick" style="bottom:140px">1 m</div>
+    <svg viewBox="0 0 60 175" aria-hidden="true"><circle cx="30" cy="12" r="11"/><path d="M14 30h32c5 0 8 4 8 9v52h-9V48h-3v127H32V104h-4v71H18V48h-3v43H6V39c0-5 3-9 8-9z"/></svg>
+    <div class="st"><img src="hero.webp" alt="" loading="lazy"><div class="plinth"></div></div>
+   </div>
+   <p class="scalecap"><span class="el">Ενδεικτική κλίμακα. Οι τελικές διαστάσεις ορίζονται από τη θέση.</span><span class="en">Indicative scale. Final dimensions follow from the site.</span></p>
+  </div>
+ </div>
+</section>
+
+<hr class="rule">
+
+<section>
+ <div class="wrap two">
+  <div>
+   <p class="eyebrow"><span class="el">Η ΘΕΣΗ</span><span class="en">The site</span></p>
+   <h2><span class="el">Εκεί όπου περνούν οι νέοι</span><span class="en">Where the young pass every day</span></h2>
+  </div>
+  <div>
+   <p class="el">Η Κόρη προτείνεται για έναν τόπο της Αθήνας όπου περνούν καθημερινά νέοι άνθρωποι: μια πανεπιστημιούπολη, έναν σταθμό, τον κήπο ενός μουσείου, ένα πάρκο. Η θέση συμφωνείται με τον φορέα που θα φιλοξενήσει το έργο.</p>
+   <p class="en">Kore is proposed for a place in Athens that young people cross every day: a university campus, a station, a museum garden, a park. The site is agreed with the institution that will host the work.</p>
+  </div>
+ </div>
+</section>
+
+<section class="dark">
+ <div class="wrap works">
+  <div>
+   <p class="eyebrow"><span class="el">ΗΔΗ ΣΤΗΝ ΑΘΗΝΑ</span><span class="en">Already in Athens</span></p>
+   <h2><span class="el">Έργα του γλύπτη στην πόλη</span><span class="en">The sculptor's works in the city</span></h2>
+   <ul>
+    <li><strong><span class="el">Πρόσφυγας – Η Γυναίκα της Σμύρνης</span><span class="en">Refugee – Woman of Smyrna</span></strong><span><span class="el">Πλατεία Αγίου Γεωργίου, Νέο Ψυχικό · 2022 · 272 εκ. με τη βάση</span><span class="en">Plateia Agiou Georgiou, Neo Psychiko · 2022 · 272 cm with base</span></span></li>
+    <li><strong><span class="el">Αρεταίεια</span><span class="en">Aretaieia</span></strong><span><span class="el">Προαύλιο Αρεταίειου Νοσοκομείου, Λεωφόρος Βασιλίσσης Σοφίας · 270 εκ. με τη βάση</span><span class="en">Forecourt of the Aretaieion Hospital, Vasilissis Sofias Avenue · 270 cm with base</span></span></li>
+    <li><strong><span class="el">Κόρη II</span><span class="en">Kore II</span></strong><span><span class="el">Γενικό Νοσοκομείο Παίδων Αθηνών «Παναγιώτη &amp; Αγλαΐας Κυριακού»</span><span class="en">General Children's Hospital of Athens “Panagiotis &amp; Aglaia Kyriakou”</span></span></li>
+   </ul>
+   <p style="margin-top:26px"><span class="el">Ο Γιώργος Πετρίδης έχει 40 δημόσια έργα τοποθετημένα σε 7 τομείς και 8 χώρες.</span><span class="en">George Petrides has 40 public works placed in 7 sectors and 8 countries.</span> <a href="https://www.petrides.art">www.petrides.art</a></p>
+  </div>
+  <figure>
+   <img src="kore2.webp" width="675" height="900" loading="lazy" alt="Kore II, a gilded bust of a girl on a white base in a hospital courtyard">
+   <figcaption><span class="el">Κόρη II, Νοσοκομείο Παίδων «Π. &amp; Α. Κυριακού», Αθήνα.</span><span class="en">Kore II, “P. &amp; A. Kyriakou” Children's Hospital, Athens.</span></figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="contact">
+ <div class="wrap">
+  <p class="eyebrow"><span class="el">ΕΠΙΚΟΙΝΩΝΙΑ</span><span class="en">Contact</span></p>
+  <h2><span class="el">Να μιλήσουμε για τη θέση</span><span class="en">Let us talk about the site</span></h2>
+  <p class="el">Για μια παρουσίαση της πρότασης στον φορέα σας, γράψτε στο εργαστήριο.</p>
+  <p class="en">To arrange a presentation of the proposal to your institution, write to the studio.</p>
+  <a class="btn" href="mailto:studio@petrides.art?subject=Kore%20%C2%B7%20Athens">studio@petrides.art</a>
+ </div>
+</section>
+</main>
+
+<footer class="dark">
+ <div class="wrap">
+  <span>© George Petrides</span>
+  <nav aria-label="Sites">
+   <a href="https://www.petrides.art">petrides.art</a>
+   <a href="https://www.petrides.studio">petrides.studio</a>
+   <a href="https://www.sulala.art">sulala.art</a>
+   <a href="https://www.publicart.health">publicart.health</a>
+  </nav>
+ </div>
+</footer>
+
+<script>
+(function(){
+ var root=document.documentElement,btns=document.querySelectorAll('[data-set]');
+ function set(l,save){root.setAttribute('data-lang',l);root.lang=l;
+  for(var i=0;i<btns.length;i++)btns[i].setAttribute('aria-pressed',btns[i].getAttribute('data-set')===l?'true':'false');
+  document.title=l==='en'?'Kore · A proposal for Athens · George Petrides':'Κόρη · Πρόταση για την Αθήνα · George Petrides';
+  if(save){try{localStorage.setItem('kore-lang',l)}catch(e){}}}
+ var l=null;try{l=localStorage.getItem('kore-lang')}catch(e){}
+ if(!l){l=/^el/i.test(navigator.language||'')?'el':(/[?&]lang=en/.test(location.search)?'en':'el');if(!/^el/i.test(navigator.language||''))l='en'}
+ if(/[?&]lang=(el|en)/.test(location.search))l=RegExp.$1;
+ set(l,false);
+ for(var i=0;i<btns.length;i++)btns[i].addEventListener('click',function(){set(this.getAttribute('data-set'),true)});
+})();
+</script>
+</body>
+</html>
